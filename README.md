@@ -1,5 +1,15 @@
 # Andy Quickboard Card v1.2.3
 
+## Project status — no longer actively maintained
+
+AI is changing the way we build and customize Home Assistant. As AI-assisted development becomes more accessible, creating dashboards and cards tailored to individual homes is becoming a more natural part of the experience.
+
+In this evolving landscape, I’ve decided to bring active maintenance of the Andy cards to a close. These projects will remain available for anyone to use, learn from, and build upon.
+
+Thank you to everyone who has used these cards, shared ideas, and contributed along the way.
+
+**This project is no longer actively maintained. No further updates or support are planned, and compatibility with future Home Assistant versions is not guaranteed.**
+
 Andy Quickboard Card is a flexible Home Assistant Lovelace card for building compact dashboards, button panels and complete navigation systems.
 
 Quickboard is a full-scale controller. A card can control entities, open nested menus, switch the visible menu in another Quickboard, or navigate between Home Assistant dashboard pages. Build a vertical icon Navbar, a horizontal tab bar, a central menu-only control panel, or combine all of them.
@@ -383,11 +393,3 @@ card_mod:
 After replacing the JavaScript file or installing a HACS release, reload Home Assistant's frontend and perform a hard refresh. If the browser still uses an older file, update the version query in the manual resource URL.
 
 See [CHANGELOG.md](CHANGELOG.md) for release changes.
-
-## Support the project
-
-I build and maintain Home Assistant cards in my spare time and share them freely with the community. If Andy Quickboard Card is useful in your setup, you can support continued development here:
-
-<a href="https://www.buymeacoffee.com/AndyBonde" target="_blank">
-  <img src="https://cdn.buymeacoffee.com/buttons/v2/default-yellow.png" width="160" alt="Buy Me a Coffee">
-</a>
